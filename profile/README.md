@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="../public/wip.png" alt="Work in Progress" width="693">
-</p>
+# DITIB RLP
 
-# .github
-Internal organization profile and documentation
+![Work in Progress](/public/wip.png)
+
+Das GitHub-Profil von DITIB RLP befindet sich im Aufbau.
